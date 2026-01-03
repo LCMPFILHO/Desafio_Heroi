@@ -1,5 +1,5 @@
 // Variáveis
-let nomeHeroi = "Arthas";
+let nomeHeroi = "Kratos";
 let xpHeroi = 7200;
 let nivel = "";
 
